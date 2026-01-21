@@ -1,0 +1,29 @@
+
+Synthetic Data Experiments Summary
+==================================
+
+Geometric Brownian Motion (n=20 runs):
+- WK-means Total Accuracy: 83.5% (+/- 3.3%)
+- MK-means Total Accuracy: 92.3% (+/- 1.0%)
+
+Merton Jump Diffusion (n=20 runs):
+- WK-means Total Accuracy: 99.0% (+/- 0.2%)
+- MK-means Total Accuracy: 75.4% (+/- 0.2%)
+
+Key Findings:
+1. WK-means significantly outperforms MK-means for non-Gaussian distributions (Merton)
+2. Both algorithms perform well on Gaussian data (gBm)
+3. WK-means has much better regime-on (crisis detection) accuracy
+4. Window length h1 affects accuracy - too small leads to noise, optimal around h1=35
+
+Generated Figures:
+- figure5a/b: gBm synthetic path and log returns
+- figure6a/b: gBm mean-variance scatter plots
+- figure7a/b: gBm historical coloring
+- figure8: gBm centroid approximation
+- figure9a/b: Merton path and log returns
+- figure10a/b: Merton mean-variance scatter plots
+- figure11: Merton skew-kurtosis plot
+- figure12a/b: Merton historical coloring
+- figure13: Merton centroid approximation
+- figure15: Hyperparameter sensitivity
